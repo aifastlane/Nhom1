@@ -1,4 +1,4 @@
-# Create Google Tag Manager documentation with R
+# openEQUELLA
 
 This R script generates an automated output in easy-to-read Excel format of the contents of a GTM account, using R and the GTM API.
 
